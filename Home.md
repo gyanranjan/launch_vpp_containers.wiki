@@ -14,6 +14,7 @@ CONTAINER ID        IMAGE                      COMMAND             CREATED      
 83bbc3a171c1        granjan/ubuntu-net-ready   "/bin/bash"         7 hours ago         Up 7 hours                              sity_0
 
 **docker exec -it sity_0 bash**
+
 **docker exec -it sity_1 bash**
 
 **sudo vppctl**
